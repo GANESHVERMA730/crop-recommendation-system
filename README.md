@@ -1,5 +1,10 @@
 # 🌾 Crop Recommendation System
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://crop-recommendation-system-130.streamlit.app/)
+
+## 🚀 Live Demo
+👉 [Click here to try the app!](https://crop-recommendation-system-130.streamlit.app/)
+
 A data-driven web application that recommends the best crop to grow
 based on soil nutrients and climate conditions — built as part of the
 Innovative IT (Internal Test) project for Data Science subject.
