@@ -19,7 +19,7 @@ Innovative IT (Internal Test) project for Data Science subject.
 | Ganesh Kumar Verma ⭐ | 202410101360130 |
 | Raj Sharma | 202410101360129 |
 | Abhash Mayank | 202410101360179 |
-| Aman Singh | 202410101360145 |
+| Akash Gupta | 202410101360130 |
 
 > ⭐ Project Lead
 
