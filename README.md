@@ -12,7 +12,7 @@ Innovative IT (Internal Test) project for Data Science subject.
 ---
 
 ## 👨‍💻 Team Members
-## 👨‍💻 Team name: Shaktimaan
+## 👨‍💻 Team name: Shaktimaan ⭐
 
 | Name | Roll Number |
 |------|-------------|
